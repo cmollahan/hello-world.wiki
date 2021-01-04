@@ -1,6 +1,6 @@
 # The Largest Heading
 ## The second largest heading
-####### tiny heading
+###### tiny heading
 
 This is regular text.
 
